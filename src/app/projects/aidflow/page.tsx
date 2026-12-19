@@ -80,10 +80,11 @@ export default function Page() {
 
       <section className="section">
         <div className="wrap stack">
-          <h2>Build something like this.</h2>
-          <p className="lede">AidFlow is probability and code used on a real problem: what matters most, and how sure are we? That is the same thinking quants use every day.</p>
+          <h2>They joined NHSQA. Then they built this. Your turn.</h2>
+          <p className="lede">Sathvik and Manvith are NHSQA members. AidFlow is probability and code used on a real problem: what matters most, and how sure are we? Join free, learn the same skills in our lessons, get a mentor, and build the next one.</p>
           <div className="btns">
-            <Link href="/learn" className="btn">Start the lessons</Link>
+            <Link href="/join" className="btn">Join NHSQA free</Link>
+            <Link href="/learn" className="btn alt">Start the lessons</Link>
             <Link href="/projects" className="btn alt">See all projects</Link>
           </div>
         </div>

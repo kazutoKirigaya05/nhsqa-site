@@ -14,7 +14,8 @@ export default function Page() {
       <section className="page-head">
         <div className="wrap stack">
           <h1 className="long">Built by NHSQA students.</h1>
-          <p className="lede">The point of learning this stuff is to use it. Here is what our members have made.</p>
+          <p className="lede">The point of learning this stuff is to use it. Here is what our members have made. Join free, and your project could be next.</p>
+          <div className="btns"><Link href="/join" className="btn">Join NHSQA free</Link></div>
         </div>
       </section>
 
