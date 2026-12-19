@@ -29,6 +29,7 @@ export function SiteFooter() {
               <li><Link href="/sponsors">Sponsor us</Link></li>
               <li><Link href="/mentors">Become a mentor</Link></li>
               <li><Link href="/kits">Quant kits</Link></li>
+              <li><Link href="/projects">Student projects</Link></li>
             </ul>
           </div>
           <div>

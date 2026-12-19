@@ -25,6 +25,16 @@ export default function Home() {
         </div>
       </section>
 
+      <aside className="win-strip" aria-label="News">
+        <div className="wrap">
+          <Link href="/projects/aidflow">
+            <span className="win-badge">We won</span>
+            <span>AidFlow, built by NHSQA students, won Congressman Jefferson Shreve&apos;s Congressional App Challenge.</span>
+            <span className="win-go">See the app</span>
+          </Link>
+        </div>
+      </aside>
+
       <section className="board" aria-label="NHSQA in numbers">
         <div className="wrap">
           <ul>

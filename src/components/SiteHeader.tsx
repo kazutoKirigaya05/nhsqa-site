@@ -13,6 +13,7 @@ const LINKS = [
   ["/daily", "Puzzle"],
   ["/pipeline", "Pipeline"],
   ["/kits", "Quant kits"],
+  ["/projects", "Projects"],
   ["/events", "Events"],
 ] as const;
 const PRO = [
